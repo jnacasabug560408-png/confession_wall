@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18114613624",
+    "project_id": "confession-wall-app",
+    "storage_bucket": "confession-wall-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18114613624:android:72c13da8615703caf7788d",
+        "android_client_info": {
+          "package_name": "com.example.confession_wall"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2rPJpS4RltLXXgWOOckibqUV94kHvXoY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
