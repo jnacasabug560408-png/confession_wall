@@ -50,7 +50,6 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = Theme.of(context).colorScheme;
     return Scaffold(
       body: SafeArea(
         child: Center(
@@ -64,13 +63,16 @@ class _LoginScreenState extends State<LoginScreen> {
                   mainAxisSize: MainAxisSize.min,
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Icon(Icons.forum_rounded, size: 72, color: scheme.primary),
-                    const SizedBox(height: 12),
-                    Text(AppConstants.appName,
-                        textAlign: TextAlign.center,
-                        style: Theme.of(context).textTheme.headlineMedium
-                            ?.copyWith(fontWeight: FontWeight.bold)),
-                    const SizedBox(height: 6),
+                    Center(
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(16),
+                        child: Image.asset(
+                          'assets/images/logo_full.png',
+                          width: 240,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: 16),
                     Text(AppConstants.tagline,
                         textAlign: TextAlign.center,
                         style: Theme.of(context).textTheme.bodyMedium),
